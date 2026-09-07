@@ -434,6 +434,7 @@ module apimOpenaiApi './inference-api.bicep' = {
     appInsightsLogSettings: appInsightsLogSettings
   }
   dependsOn: [
+    apiUniversalLLM
     policyFragments
     llmBackends
     llmBackendPools

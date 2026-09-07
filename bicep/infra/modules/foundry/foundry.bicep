@@ -283,6 +283,7 @@ module modelDeployments 'deployments.bicep' = [for (config, i) in aiServicesConf
     modelsConfig: filter(modelsConfig, model => !contains(model, 'aiservice') || model.aiservice == foundryResources[i].name )
   }
   dependsOn: [
+    aiProject
     privateEndpoints
   ]
 }]

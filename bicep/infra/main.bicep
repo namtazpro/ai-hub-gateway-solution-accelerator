@@ -473,15 +473,6 @@ param aiFoundryModelsConfig array = [
     aiserviceIndex: 0
   }
   {
-    name: 'DeepSeek-R1'
-    publisher: 'DeepSeek'
-    version: '1'
-    sku: 'GlobalStandard'
-    capacity: 1
-    retirementDate: '2099-12-30'
-    aiserviceIndex: 0
-  }
-  {
     name: 'Phi-4'
     publisher: 'Microsoft'
     version: '3'
@@ -506,15 +497,6 @@ param aiFoundryModelsConfig array = [
     sku: 'GlobalStandard'
     capacity: 100
     retirementDate: '2027-02-05'
-    aiserviceIndex: 1
-  }
-  {
-    name: 'DeepSeek-R1'
-    publisher: 'DeepSeek'
-    version: '1'
-    sku: 'GlobalStandard'
-    capacity: 1
-    retirementDate: '2099-12-30'
     aiserviceIndex: 1
   }
   {

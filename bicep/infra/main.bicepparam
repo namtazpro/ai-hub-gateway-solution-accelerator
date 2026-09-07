@@ -223,16 +223,6 @@ param aiFoundryModelsConfig = [
     aiserviceIndex: 0
   }
   {
-    name: 'DeepSeek-R1'
-    publisher: 'DeepSeek'
-    version: '1'
-    sku: 'GlobalStandard'
-    capacity: 1
-    retirementDate: '2099-12-30'
-    inferenceApiVersion: '2024-05-01-preview'
-    aiserviceIndex: 0
-  }
-  {
     name: 'text-embedding-3-large'
     publisher: 'OpenAI'
     version: '1'
@@ -297,16 +287,6 @@ param aiFoundryModelsConfig = [
     sku: 'GlobalStandard'
     capacity: 100
     retirementDate: '2027-02-05'
-    aiserviceIndex: 1
-  }
-  {
-    name: 'DeepSeek-R1'
-    publisher: 'DeepSeek'
-    version: '1'
-    sku: 'GlobalStandard'
-    capacity: 1
-    retirementDate: '2099-12-30'
-    inferenceApiVersion: '2024-05-01-preview'
     aiserviceIndex: 1
   }
   {

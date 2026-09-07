@@ -404,6 +404,9 @@ local/**/*
 
 .debug
 .git*
+!.github/
+!.github/skills/
+!.github/skills/**
 .vscode
 **/__azurite_db*__.json
 **/__blobstorage__
